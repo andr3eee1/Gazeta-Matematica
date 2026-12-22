@@ -8,25 +8,31 @@ The primary goal is to provide clear, step-by-step solutions for challenging hig
 
 ## Repository Structure
 
-The solutions are organized into `.typ` files based on the magazine's issue number.
+The solutions are grouped by school year, because issue numbers repeat every year. Each school year runs from issue 6-7-8 to the following spring.
 
--   `X.typ`: Contains problems from issue number `X`.
--   `sX.typ`: Contains problems from the supplement of issue number `X`.
--   `/pdf/`: Contains pre-compiled PDF versions of the solutions for easy viewing and printing.
--   `/img/`: Contains images and diagrams used in the Typst documents.
+```
+2025-2026/        issues 6-7-8/2025 to 1/2026
+  X.typ           problems from issue X
+  sX.typ          problems from the supplement of issue X
+  pdf/            compiled PDFs
+  img/            images used in the solutions
+2026-2027/        issues 6-7-8/2026 onwards, same layout
+```
 
 ## Usage
 
-You can browse the source code directly in the `.typ` files. For a properly formatted view, it is recommended to check the pre-compiled files in the `/pdf/` directory.
+You can browse the source code directly in the `.typ` files of each school year. For a properly formatted view, it is recommended to check the pre-compiled files in that year's `pdf/` directory.
 
 To compile the source files yourself, you need to have Typst installed. You can then run the following command in your terminal:
 ```bash
-typst compile <filename>.typ
+typst compile 2025-2026/9.typ 2025-2026/pdf/9.pdf
 ```
 
 ## Solved Problems Index
 
 Here is a list of the problems solved in this repository. Some solutions are marked as a work in progress (TODO).
+
+## School year 2025-2026
 
 ### Gazeta Matematică 6-7-8 / 2025
 
