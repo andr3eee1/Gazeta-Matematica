@@ -1,4 +1,4 @@
-#import "@local/my-math:0.1.0": *
+#import "../lib/my-math.typ": *
 
 #show: project.with(
   title: "Rezolvari suplimentul gazetei matematice 1 pe 2026",

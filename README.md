@@ -11,6 +11,7 @@ The primary goal is to provide clear, step-by-step solutions for challenging hig
 The solutions are grouped by school year, because issue numbers repeat every year. Each school year runs from issue 6-7-8 to the following spring.
 
 ```
+lib/my-math.typ   template and notation used by every file
 2025-2026/        issues 6-7-8/2025 to 1/2026
   X.typ           problems from issue X
   sX.typ          problems from the supplement of issue X
@@ -25,8 +26,21 @@ You can browse the source code directly in the `.typ` files of each school year.
 
 To compile the source files yourself, you need to have Typst installed. You can then run the following command in your terminal:
 ```bash
-typst compile 2025-2026/9.typ 2025-2026/pdf/9.pdf
+typst compile --root . 2026-2027/10.typ 2026-2027/pdf/10.pdf
 ```
+
+Run it from the repository root. `--root .` is needed because the files import `lib/my-math.typ` from the parent folder. No other package has to be installed.
+
+### Template
+
+`lib/my-math.typ` provides:
+
+-   `project`: page setup, title, author and date.
+-   `problem(number, author: ...)`: the statement, in a grey box on a new page.
+-   `proof`: the solution, closed with a square.
+-   `floor(x)`: integer part, written `[x]`.
+-   `frp(x)`: fractional part, written `{x}`.
+-   `arc(A B)`: circle arc.
 
 ## Solved Problems Index
 
