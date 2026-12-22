@@ -127,3 +127,30 @@ Here is a list of the problems solved in this repository. Some solutions are mar
 -   **25346**: Bounding a sum of fractions.
 -   **25347**: Properties of orthocenters in an inscriptible quadrilateral.
 -   **25348**: Proving `floor((2+sqrt(3))^n)` is odd.
+
+## School year 2026-2027
+
+### Gazeta Matematică 10 / 2026
+
+-   **29486**: Exponential equation solved with AM-GM.
+-   **29487**: `|z^2 + z + i| <= 1/sqrt(2)` on the unit circle.
+-   **29488**: Functional equation `f(x+y)^2 = f(x^2) + 4^y (f(x) - 1)`.
+-   **29489**: Inequality with sums of cubes and a fourth power.
+-   **29490**: Counting pairs of unit complex numbers with real sums.
+-   **29491**: Largest set where `a - b` does not divide `a + b`.
+-   **29492**: Ordering complex numbers so that partial sums stay in the unit disc.
+
+### Supliment GM 10 / 2026
+
+-   **26301**: Cyclic sum of logarithms.
+-   **26302**: Symmetric system with sums of powers.
+-   **26303**: Logarithmic system with no solutions.
+-   **26304**: Coprime terms of `a_(n+1) = a_n^2 - 2`.
+-   **26305**: Inequality with nested logarithms.
+-   **26306**: Set of complex numbers containing all multiples of `pi`.
+-   **26307**: No injective `f` with `f(2^x) + f(5^x) = 1`.
+-   **26308**: Convexity of `5^x` and concavity of `log_5 x`.
+-   **26309**: Equation `|z| = |z-1| = |z^2-z+1|`.
+-   **26310**: Three unit complex numbers with sum 1.
+-   **26311**: Rigid numbers and the integer part.
+-   **26312**: Inequality with moduli of differences.
