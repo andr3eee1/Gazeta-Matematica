@@ -79,9 +79,12 @@
 
   Fie $n_0 >= 1$ cu $P_(n_0) in RR$ și $N = F_(n_0+2) - 1 >= 1$. Deci $z_1^N in RR$.
 
-  Arătăm că șirul $(F_n)$ este periodic modulo $N$. Perechile de resturi ale numerelor $(F_n, F_(n+1))$ modulo $N$ iau cel mult $N^2$ valori, deci există $i < j$ cu $F_i equiv F_j$ și $F_(i+1) equiv F_(j+1) (mod N)$. Alegem $i$ minim cu această proprietate. Dacă $i >= 1$, din $F_(i-1) = F_(i+1) - F_i$ și $F_(j-1) = F_(j+1) - F_j$ rezultă $F_(i-1) equiv F_(j-1) (mod N)$, ceea ce contrazice minimalitatea lui $i$. Deci $i = 0$ și, cu $T = j >= 1$, din relația de recurență obținem $F_(m+T) equiv F_m (mod N)$ pentru orice $m in NN$.
+  Considerăm cele $N^2 + 1$ perechi $(F_i, F_(i+1))$, $i in {0, 1, ..., N^2}$. Există cel mult $N^2$ perechi de resturi modulo $N$, deci, din principiul cutiei, există $i < j$ cu
+  $ F_i equiv F_j (mod N), quad F_(i+1) equiv F_(j+1) (mod N). $
+  Fie $T = j - i >= 1$. Cum $F_(m-1) = F_(m+1) - F_m$, coborând indicii de $i$ ori obținem $F_0 equiv F_T$ și $F_1 equiv F_(T+1) (mod N)$. Din relația de recurență rezultă $F_(m+T) equiv F_m (mod N)$ pentru orice $m in NN$, deci
+  $ F_(k T+1) equiv F_1 = 1 (mod N), quad forall k in NN. $
 
-  În particular, $F_(k T+1) equiv F_1 = 1 (mod N)$ pentru orice $k in NN$. Pentru $k >= 2$, fie $n = k T - 1 >= 1$. Atunci $F_(n+2) - 1 = F_(k T+1) - 1 = N q$, cu $q in NN$, deci
+  Pentru $k >= 2$, fie $n = k T - 1 >= 1$. Atunci $F_(n+2) - 1 = F_(k T+1) - 1 = N q$, cu $q in NN$, deci
   $ P_n = z_1^(N q) = (z_1^N)^q in RR. $
   Prin urmare, $P_(k T-1) in RR$ pentru orice $k >= 2$, adică există o infinitate de $n$ pentru care $P_n$ este real.
 ]
