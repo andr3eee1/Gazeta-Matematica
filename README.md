@@ -168,3 +168,28 @@ Here is a list of the problems solved in this repository. Some solutions are mar
 -   **26310**: Three unit complex numbers with sum 1.
 -   **26311**: Rigid numbers and the integer part.
 -   **26312**: Inequality with moduli of differences.
+
+### Gazeta Matematică 11 / 2026
+
+-   **29510**: Smallest sum of intersection sizes.
+-   **29511**: Logarithmic inequality with `abc = 8`.
+-   **29512**: Exponential equation solved by convexity.
+-   **29513**: Fibonacci exponents and real products.
+-   **29514**: Circumcenter as centroid of the orthic triangle.
+-   **29515**: Maximum of an expression in unit complex numbers.
+-   **29516**: Functional inequality with `min` and `max`.
+
+### Supliment GM 11 / 2026
+
+-   **26349**: Equation with a square root and a cube root.
+-   **26350**: Integer parts of square and cube roots.
+-   **26351**: Exponential equation solved with AM-GM.
+-   **26352**: Right isosceles triangle from complex relations.
+-   **26353**: Integer relation between logarithms.
+-   **26354**: Injectivity from a functional equation.
+-   **26355**: Non-injective ratio on a chord of the circumcircle.
+-   **26356**: Isosceles and equilateral triangles on the graph of `2^x`.
+-   **26357**: Parallelogram of centroids and its perimeter.
+-   **26358**: Bounds for `|z_1 - z_2|` on two discs.
+-   **26359**: Equation with three square roots.
+-   **26360**: Logarithmic equation solved by factoring.
