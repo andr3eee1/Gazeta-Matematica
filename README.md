@@ -144,6 +144,23 @@ Here is a list of the problems solved in this repository. Some solutions are mar
 
 ## School year 2026-2027
 
+### Gazeta Matematică 6-7-8 / 2026
+
+-   **29421**: Exponential equation with a symmetry.
+-   **29422**: Logarithmic equation solved by monotonicity.
+-   **29423**: Trigonometric inequality in an acute triangle.
+-   **29424**: Double counting of three-coloured triples.
+-   **29425**: Centroid of a cyclic polygon.
+-   **29426**: Unit complex numbers and `1/(z-1)`.
+-   **29427**: Triangles and integer parts of tangents.
+-   **29428**: Roots of -1 and a rational parameter.
+-   **29429**: Permutations preserving prime divisors.
+-   **29430**: Permutations with divisible partial sums.
+-   **29431**: Functional equation on a set and its mirror image.
+-   **29432**: Divisibility and a power sequence.
+-   **29433**: Cyclic sums and roots of unity.
+-   **29434**: Soldiers in a line arrangement.
+
 ### Gazeta Matematică 10 / 2026
 
 -   **29486**: Exponential equation solved with AM-GM.
