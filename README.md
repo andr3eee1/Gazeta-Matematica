@@ -1,6 +1,6 @@
 # Rezolvări Gazeta Matematică
 
-[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/andr3eee1/GM2025-2026)
+[![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/andr3eee1/Gazeta-Matematica)
 
 This repository contains personal solutions to selected problems from the Romanian mathematics journal *Gazeta Matematică* (GM). All solutions are written using the [Typst](https://typst.app/) typesetting system.
 
