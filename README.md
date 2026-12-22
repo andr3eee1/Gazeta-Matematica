@@ -1,4 +1,4 @@
-# Rezolvări Gazeta Matematică 2025-2026
+# Rezolvări Gazeta Matematică
 
 [![Ask DeepWiki](https://devin.ai/assets/askdeepwiki.png)](https://deepwiki.com/andr3eee1/GM2025-2026)
 
@@ -160,6 +160,31 @@ Here is a list of the problems solved in this repository. Some solutions are mar
 -   **29432**: Divisibility and a power sequence.
 -   **29433**: Cyclic sums and roots of unity.
 -   **29434**: Soldiers in a line arrangement.
+
+### Gazeta Matematică 9 / 2026
+
+-   **29462**: Logarithmic recurrence.
+-   **29463**: Four unit complex numbers with zero sum.
+-   **29464**: Logarithmic equation with a variable base.
+-   **29465**: Equality of two sets of cosines.
+-   **29466**: Chains of surjective functions.
+-   **29467**: Four points with distances in `[1, sqrt(2)]`.
+-   **29468**: Smallest variation of a `2k x 2k` table.
+
+### Supliment GM 9 / 2026
+
+-   **26253**: Logarithmic inequality with `abc = 1`.
+-   **26254**: Equation with infinitely many natural solutions.
+-   **26255**: Cyclic inequality with logarithms.
+-   **26256**: Integer part of `28 log_5 3`.
+-   **26257**: Domain of a square root with a parameter.
+-   **26258**: Logarithmic inequalities on `(0, 1)`.
+-   **26259**: Integer relation between logarithms.
+-   **26260**: Functional equation `f(f(x)) = x^2 - x + 1`.
+-   **26261**: Quadratic equation with a root of modulus at most 2.
+-   **26262**: Equation with a fractional part.
+-   **26263**: Inequalities with moduli.
+-   **26264**: Equality case in a logarithmic inequality.
 
 ### Gazeta Matematică 10 / 2026
 
